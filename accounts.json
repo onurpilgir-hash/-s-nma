@@ -1,0 +1,222 @@
+[
+  {
+    "name": "murat.cetin",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "murat.cetin071975@gmail.com",
+    "pass": "ofygymmbtwlxnmyq",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "planet.tr86",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "planet.tr86@gmail.com",
+    "pass": "jyymengenbczddvh",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "plannet19777",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "plannet19777@gmail.com",
+    "pass": "xuirvwcquomyvjev",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "sedaserec",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "sedaserec@gmail.com",
+    "pass": "jdozymdelgzhlcuv",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "hpmadencilik",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "hpmadencilik@gmail.com",
+    "pass": "yykeffuvaxdpeiwl",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "onurpilgir",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "onurpilgir@gmail.com",
+    "pass": "liwsifazjkvehovy",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "info.hpmaden",
+    "host": "smtp.hostinger.com",
+    "port": 587,
+    "user": "info@hpmaden.com",
+    "pass": "AKS834T+z7UP@pJ8q",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "onur.pilgir",
+    "host": "smtp.hostinger.com",
+    "port": 587,
+    "user": "onur.pilgir@hpmaden.com",
+    "pass": "j#EzRKRF8$h87HD",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "fullmak.denison.gmail",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "fullmak.denison@gmail.com",
+    "pass": "uiszicdneqjzjimx",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.hydraulic.gmx",
+    "host": "smtp.gmx.com",
+    "port": 587,
+    "user": "fullmak.hydraulic@gmx.com",
+    "pass": "m78963219",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.denison.gmx",
+    "host": "smtp.gmx.com",
+    "port": 587,
+    "user": "fullmak.denison@gmx.com",
+    "pass": "m963258743",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.hydraulic.gmail",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "fullmak.hydraulic@gmail.com",
+    "pass": "m963258741",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.hydraulic.proton",
+    "host": "smtp.protonmail.com",
+    "port": 587,
+    "user": "fullmak.hydraulic@proton.me",
+    "pass": "m963258742",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.denison.proton",
+    "host": "smtp.protonmail.com",
+    "port": 587,
+    "user": "fullmak.denison@proton.me",
+    "pass": "m963258743",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.hydraulic.mailfence",
+    "host": "smtp.mailfence.com",
+    "port": 587,
+    "user": "fullmak.hydraulic@mailfence.com",
+    "pass": "m963258744",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "fullmak.denison.mailfence",
+    "host": "smtp.mailfence.com",
+    "port": 587,
+    "user": "fullmak.denison@mailfence.com",
+    "pass": "m78963217",
+    "displayName": "FULLMAK",
+    "enabled": true,
+    "group": "fullmak"
+  },
+  {
+    "name": "hp.maden34",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "hp.maden34@gmail.com",
+    "pass": "m963258741",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "hpmarstone",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "hpmarstone@gmail.com",
+    "pass": "m78945612",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "marblehp8",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "marblehp8@gmail.com",
+    "pass": "m78963214",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "derya.seling",
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "user": "derya.seling@gmail.com",
+    "pass": "m78963217",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "hpmadencilik.mailfence",
+    "host": "smtp.mailfence.com",
+    "port": 587,
+    "user": "hpmadencilik@mailfence.com",
+    "pass": "m78963219",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  },
+  {
+    "name": "hpmadencilik.proton",
+    "host": "smtp.protonmail.com",
+    "port": 587,
+    "user": "hpmadencilik@proton.me",
+    "pass": "m78963219",
+    "displayName": "HP MADEN",
+    "enabled": true,
+    "group": "mermer"
+  }
+]
